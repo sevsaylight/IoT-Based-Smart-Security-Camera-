@@ -1,0 +1,7 @@
+# Local secrets (never push real Wi-Fi/web credentials)
+secrets.h
+
+# Build artifacts / OS metadata
+build/
+.DS_Store
+Thumbs.db

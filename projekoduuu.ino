@@ -9,14 +9,7 @@
 #include <time.h>
 #include <vector>
 #include <algorithm>
-
-// ==================== 1. USER CONFIGURATION ====================
-const char* WIFI_SSID     = "Topkapi_Akademik";
-const char* WIFI_PASSWORD = "T@2024!!";
-
-// Web interface login credentials
-const char* WEB_USER      = "admin";
-const char* WEB_PASS      = "1234";
+#include <secrets.h>
 
 // Turkey Time Zone (UTC+3) and NTP Servers
 const long  GMT_OFFSET_SEC      = 3 * 3600;
@@ -24,7 +17,7 @@ const int   DAYLIGHT_OFFSET_SEC = 0;
 const char* NTP_SERVER_1        = "pool.ntp.org";
 const char* NTP_SERVER_2        = "time.google.com";
 
-// ==================== 2. HARDWARE PIN DEFINITIONS ====================
+// ==================== 1. HARDWARE PIN DEFINITIONS ====================
 #define PIR_PIN         14   // HC-SR501 PIR sensor OUT pin
 #define STATUS_LED_PIN  21   // External status LED (with 220/330 ohm resistor)
 
@@ -216,7 +209,7 @@ void updateSDStats() {
 
 void initTFT() {
   tft.initR(INITR_BLACKTAB);
-  tft.setRotation(1);
+  tft.setRotation(3);
   tft.fillScreen(ST77XX_BLACK);
 
   tft.fillRect(0, 0, 160, 17, 0x1976);
